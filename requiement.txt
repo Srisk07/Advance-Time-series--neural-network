@@ -1,0 +1,15 @@
+numpy
+pandas
+pyyaml
+joblib
+tqdm
+
+torch
+scikit-learn
+matplotlib
+
+statsmodels
+shap
+
+# Optional but common environment helpers
+pathlib
